@@ -1,4 +1,4 @@
-# 화면펜 (ScreenPen)
+# 쓱 (Sseuk)
 
 발표할 때 맥 화면 위에 그림을 그리고, 커서와 클릭을 강조하는 무료 메뉴 막대 앱이에요.
 
@@ -8,11 +8,11 @@
 |---|---|
 | ![스포트라이트](images/spotlight.png) | ![커서 강조](images/highlight.png) |
 
-[38초 데모 영상 보기 (mp4)](https://github.com/jamittlee-sudo/screenpen-app/releases/download/v1.1/ScreenPen-demo.mp4)
+[38초 데모 영상 보기 (mp4)](https://github.com/jamittlee-sudo/sseuk-app/releases/download/v1.2/Sseuk-demo.mp4)
 
 ## 내려받기
 
-[Releases](https://github.com/jamittlee-sudo/screenpen-app/releases/latest)에서 `ScreenPen-1.1.zip`을 내려받아요. 설치 방법은 아래 "설치"에 있어요.
+[Releases](https://github.com/jamittlee-sudo/sseuk-app/releases/latest)에서 `Sseuk-1.2.zip`을 내려받아요. 설치 방법은 아래 "설치"에 있어요.
 
 ## 기능
 
@@ -32,6 +32,6 @@
 
 ## 설치
 
-1. `화면펜.zip`의 압축을 풀고, 앱을 응용 프로그램 폴더로 옮겨요
+1. `쓱.zip`의 압축을 풀고, 앱을 응용 프로그램 폴더로 옮겨요
 2. 처음 열 때 "확인되지 않은 개발자" 경고가 나오면, 시스템 설정 > 개인정보 보호 및 보안 맨 아래에서 "그래도 열기"를 눌러요
 3. 맥을 켤 때 자동으로 실행하려면 시스템 설정 > 일반 > 로그인 항목에 추가해요
