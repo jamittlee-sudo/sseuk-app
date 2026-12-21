@@ -2,6 +2,15 @@
 
 발표할 때 맥 화면 위에 그림을 그리고, 커서와 클릭을 강조하는 무료 메뉴 막대 앱이에요.
 
+### [⬇ 쓱 내려받기 (Sseuk-1.2.zip)](https://github.com/jamittlee-sudo/sseuk-app/releases/latest/download/Sseuk-1.2.zip)
+
+1. 위 링크를 눌러 zip을 내려받고, 압축을 풀어요
+2. `쓱.app`을 응용 프로그램 폴더로 옮기고 더블클릭해요
+3. "열 수 없음" 경고가 뜨면 시스템 설정 > 개인정보 보호 및 보안 맨 아래에서 "그래도 열기"를 누르고, 한 번 더 열어요
+4. 메뉴 막대에 펜 아이콘이 생기면 끝이에요. ⌥1을 눌러 그려 보세요
+
+macOS 13 이상, 인텔 맥과 M 시리즈 맥 모두 돼요.
+
 ![화면에 바로 그리기](images/draw.png)
 
 | 스포트라이트 | 커서 강조 |
@@ -9,10 +18,6 @@
 | ![스포트라이트](images/spotlight.png) | ![커서 강조](images/highlight.png) |
 
 [38초 데모 영상 보기 (mp4)](https://github.com/jamittlee-sudo/sseuk-app/releases/download/v1.2/Sseuk-demo.mp4)
-
-## 내려받기
-
-[Releases](https://github.com/jamittlee-sudo/sseuk-app/releases/latest)에서 `Sseuk-1.2.zip`을 내려받아요. 설치 방법은 아래 "설치"에 있어요.
 
 ## 기능
 
