@@ -2,6 +2,14 @@
 
 발표할 때 맥 화면 위에 그림을 그리고, 커서와 클릭을 강조하는 무료 메뉴 막대 앱이에요.
 
+![화면에 바로 그리기](images/draw.png)
+
+| 스포트라이트 | 커서 강조 |
+|---|---|
+| ![스포트라이트](images/spotlight.png) | ![커서 강조](images/highlight.png) |
+
+[38초 데모 영상 보기 (mp4)](https://github.com/jamittlee-sudo/screenpen-app/releases/download/v1.1/ScreenPen-demo.mp4)
+
 ## 내려받기
 
 [Releases](https://github.com/jamittlee-sudo/screenpen-app/releases/latest)에서 `ScreenPen-1.1.zip`을 내려받아요. 설치 방법은 아래 "설치"에 있어요.
