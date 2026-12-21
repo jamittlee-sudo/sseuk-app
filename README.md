@@ -4,7 +4,7 @@
 
 ## 내려받기
 
-[Releases](https://github.com/jamittlee-sudo/screenpen-app/releases/latest)에서 `ScreenPen-1.0.zip`을 내려받아요. 설치 방법은 아래 "다른 맥에 설치"에 있어요.
+[Releases](https://github.com/jamittlee-sudo/screenpen-app/releases/latest)에서 `ScreenPen-1.0.zip`을 내려받아요. 설치 방법은 아래 "설치"에 있어요.
 
 ## 기능
 
